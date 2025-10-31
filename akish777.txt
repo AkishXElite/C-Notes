@@ -1,0 +1,369 @@
+#include <iostream>
+using namespace std;
+
+class car
+{
+   public:
+    string brand;
+    string model;
+    int price;
+    int year;
+};
+int main()
+{
+    car car1;
+    car1.brand = "booo";
+    car1.model = "A-series";
+    car1.price = 8900000;
+    car1.year = 1589;
+    car1.brand;
+    
+    cout<<car1.brand<<endl;
+    cout<<car1.model<<endl;
+    
+     return 0;
+    
+}
+    
+No.2
+
+#include <iostream>
+using namespace std;
+
+class car
+{
+   public:
+    string brand;
+    string model;
+    int price;
+    int year;
+
+    void display()
+    {
+        cout<<"Brand name:"<<brand<<endl;
+        cout<<"Model name:"<<model<<endl;
+        cout<<"Price of the monster:"<<price<<endl;
+        cout<<"This monster was created in:"<<year<<endl;
+    }
+    
+    
+    
+    
+};
+int main()
+{
+    car car1;
+    car1.brand = "booo";
+    car1.model = "A-series";
+    car1.price = 8900000;
+    car1.year = 1589;
+    
+    car car2;
+    car2.brand = "rooo";
+    car2.model = "z-series";
+    car2.price = 98900000;
+    car2.year = 1349;
+    
+    
+    car1.display();
+    car2.display();
+     return 0;
+    
+}
+
+
+No.3
+
+#include <iostream>
+using namespace std;
+
+class car
+{
+   public:
+    string brand;
+    string model;
+    int price;
+    int year;
+
+    void display()
+    {
+        cout<<"Brand name:"<<brand<<endl;
+        cout<<"Model name:"<<model<<endl;
+        cout<<"Price of the monster:"<<price<<endl;
+        cout<<"This monster was created in:"<<year<<endl;
+    }
+    
+    
+    
+    
+};
+int main()
+{
+    car car1;
+    cout<<"enter your beast Name:"<<endl;
+    getline(cin,car1.brand);
+    cout<<"enter the model that you have given specially:"<<endl;
+    getline(cin,car1.model);
+    cout<<"enter the price:"<<endl;
+    cin>>car1.price;
+    cout<<"enter which year this beast was created:"<<endl;
+    cin>>car1.year;
+    cin.ignore();
+    
+    car car2;
+    cout<<"enter your beast Name:"<<endl;
+    getline(cin,car2.brand);
+    cout<<"enter the model that you have given specially:"<<endl;
+    getline(cin,car2.model);
+    cout<<"enter the price:"<<endl;
+    cin>>car2.price;
+    cout<<"enter which year this beast was created:"<<endl;
+    cin>>car2.year;
+    car1.display();
+    car2.display();
+    
+     return 0;
+    
+}
+    
+
+
+
+No.4
+
+
+
+#include <iostream>
+using namespace std;
+
+class teacher
+{
+   public:
+    string teacher;
+    string subject;
+    int year;
+
+    void display()
+    {
+        cout<<"Teacher name:"<<teacher<<endl;
+        cout<<"Years of teaching experience:"<<year<<endl;
+        cout<<"Subject they teach:"<<subject<<endl;
+    }
+    
+    
+    
+    
+};
+int main()
+{
+    teacher teacher1;
+    cout<<"enter your Teacher Name:"<<endl;
+    getline(cin,teacher1.teacher);
+    cout<<"Years of teaching:"<<endl;
+    cin>>teacher1.year;
+    cout<<"Subject they teach:"<<endl;
+    cin>>teacher1.subject;
+    cin.ignore();
+    cout<<endl;
+    
+    teacher teacher2;
+    cout<<"enter your Teacher Name:"<<endl;
+    getline(cin,teacher2.teacher);
+    cout<<"Years of teaching:"<<endl;
+    cin>>teacher2.year;
+    cout<<"Subject they teach:"<<endl;
+    cin>>teacher2.subject;
+    cout<<endl;
+    teacher1.display();
+    cout<<endl;
+    teacher2.display();
+    
+    
+     return 0;
+    
+}
+    
+
+
+
+No.5
+
+
+
+#include <iostream>
+using namespace std;
+    class Teacher
+    {
+        private:
+        string name;
+        string subject;
+        int year;
+        
+        public:
+        void setdetail(string tname,string tsubject,int tyear)
+        {
+            name = tname;
+            subject = tsubject;
+            year = tyear;
+        }
+        void display()
+        {
+            cout<<", name :"<<name<<endl;
+            cout<<", subject :"<<subject<<endl;
+            cout<<", year :"<<year<<endl;
+        }
+            
+    };
+    
+    int main()
+    {
+        Teacher t1,t2,t3;
+        
+        t1.setdetail("macro","chakra gain",97);
+        t2.setdetail("yungi","stuning blade",102);
+        t3.setdetail("wungk","eye times",120);
+        
+        t1.display();
+        t2.display();
+        t3.display();
+        return 0;
+        
+    }
+
+
+    
+
+No.6
+
+
+#include <iostream>
+using namespace std;
+class car
+{
+    public:
+    string make;
+    string model;
+    int year;
+    
+    car()
+    {
+        make = "Ayko";
+        model = "z-series";
+        year = 1269;
+    }
+     void displayinfo()
+     {
+         cout<<"Year :"<<year<<endl;
+         cout<<"Model :"<<model<<endl;
+         cout<<"Make :"<<make<<endl;
+     }
+    
+};
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    car mycar;
+    mycar.displayinfo();
+    return 0;
+}
+
+
+
+No.7
+
+
+#include <iostream>
+using namespace std;
+class teacher
+{
+    public:
+    string name;
+    string subject;
+    int salary;
+    int year;
+    
+    teacher()
+    {
+        name = "zeeshan";
+        subject = "C++";
+        year = 5;
+        salary = 500000;
+    }
+     void displayinfo()
+     {
+         cout<<"Name of the master :"<<name<<endl;
+         cout<<"Years of experience :"<<year<<endl;
+         cout<<"The subject teached is :"<<subject<<endl;
+         cout<<"salary of the master :"<<salary;
+     }
+    
+};
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    teacher myteacher;
+    myteacher.displayinfo();
+    return 0;
+}
+
+No.8
+
+#include <iostream>
+using namespace std;
+class movie
+{
+    public:
+    string tittle;
+    string director;
+    double duration;
+    
+
+movie()
+{
+    tittle = "  Ammai kossam venky";
+    director = "  Akish";
+    duration = 5.40;
+}
+
+
+void displayinfo()
+{
+    cout<<"Tittle :"<<tittle<<endl;
+    cout<<"Director :"<<director<<endl;
+    cout<<"Duration  : "<<duration<<endl;
+}
+    
+};
+int main(){
+movie mymovie;
+mymovie.displayinfo();
+return 0;
+}
+
+No.9
+
+
+
+#include <iostream>
+using namespace std;
+class parent
+{
+    public:
+    void food()
+    {
+        cout<<"inherited,burger";
+}
+    
+};
+class child : public parent
+{};
+int main()
+{
+    child b;
+    b.food();
+    return 0;
+}
